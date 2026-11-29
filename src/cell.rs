@@ -615,6 +615,7 @@ impl SudokuCell {
         else {
             self.remove_css_class("fixed");
         }
+        self.remove_css_class("completed");
     }
 
     pub fn selected (&self) -> bool {
