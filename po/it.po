@@ -13,346 +13,760 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-sudoku\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-sudoku/issues\n"
-"POT-Creation-Date: 2020-12-31 18:10+0000\n"
-"PO-Revision-Date: 2021-03-16 09:29+0100\n"
-"Last-Translator: Milo Casagrande <milo@milo.name>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-sudoku/issues/\n"
+"POT-Creation-Date: 2026-11-28 14:06+0000\n"
+"PO-Revision-Date: 2026-12-07 12:14+0100\n"
+"Last-Translator: Salvatore Cocuzza <info@salvatorecocuzza.it>\n"
 "Language-Team: Italiano <gnome-it-list@gnome.org>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 2.4.2\n"
+"X-Generator: Poedit 3.9\n"
 "X-Project-Style: gnome\n"
 
-#: data/sudoku-window.ui:7
-msgid "_New Puzzle"
-msgstr "_Nuovo puzzle"
-
-#: data/sudoku-window.ui:11
-msgid "_Clear Board"
-msgstr "Pu_lisci tavola"
-
-#: data/sudoku-window.ui:17 data/print-dialog.ui:38
-msgid "_Print"
-msgstr "Stam_pa"
-
-#: data/sudoku-window.ui:20
-msgid "Print _Current Puzzle…"
-msgstr "Stampa puzzle _attuale…"
-
-#: data/sudoku-window.ui:24
-msgid "Print _Multiple Puzzles…"
-msgstr "Stampa puzzle _multipli…"
-
-#: data/sudoku-window.ui:32
-msgid "High_lighter"
-msgstr "_Evidenziatore"
-
-#: data/sudoku-window.ui:36
-msgid "_Warnings"
-msgstr "A_vvisi"
-
-#: data/sudoku-window.ui:42
-msgid "_Help"
-msgstr "A_iuto"
-
-#: data/sudoku-window.ui:46
-msgid "_About Sudoku"
-msgstr "I_nformazioni su Sudoku"
-
-#: data/sudoku-window.ui:52 data/sudoku-window.ui:57
-#: data/org.gnome.Sudoku.desktop.in:3 src/gnome-sudoku.vala:488
-#: src/sudoku-window.vala:212
+#: data/org.gnome.Sudoku.desktop.in.in:2 src/blueprints/game-view.blp:17
+#: src/blueprints/start-view.blp:12 src/blueprints/window.blp:10
 msgid "Sudoku"
 msgstr "Sudoku"
 
-#: data/sudoku-window.ui:73
-msgid "Undo your last action"
-msgstr "Annulla l'ultima azione"
-
-#: data/sudoku-window.ui:94
-msgid "Redo your last action"
-msgstr "Ripete l'ultima operazione"
-
-#: data/sudoku-window.ui:126
-msgid "Pause"
-msgstr "Pausa"
-
-#: data/sudoku-window.ui:147
-msgid "Start playing the custom puzzle you have created"
-msgstr "Inizia a giocare con il puzzle personalizzato appena creato"
-
-#: data/sudoku-window.ui:189
-msgid "Go back to the current game"
-msgstr "Torna al gioco corrente"
-
-#: data/sudoku-window.ui:233 data/print-dialog.ui:157
-msgid "_Easy"
-msgstr "_Facile"
-
-#: data/sudoku-window.ui:241 data/print-dialog.ui:172
-msgid "_Medium"
-msgstr "_Media"
-
-#: data/sudoku-window.ui:249 data/print-dialog.ui:188
-msgid "_Hard"
-msgstr "_Difficile"
-
-#: data/sudoku-window.ui:257 data/print-dialog.ui:204
-msgid "_Very Hard"
-msgstr "_Molto difficile"
-
-#: data/sudoku-window.ui:265
-msgid "_Create your own puzzle"
-msgstr "_Crea un puzzle personalizzato"
-
-#: data/org.gnome.Sudoku.appdata.xml.in:7
-msgid "GNOME Sudoku"
-msgstr "GNOME Sudoku"
-
-#: data/org.gnome.Sudoku.appdata.xml.in:8 data/org.gnome.Sudoku.desktop.in:4
-msgid "Test your logic skills in this number grid puzzle"
+#: data/org.gnome.Sudoku.desktop.in.in:3
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:8
+msgid "Test yourself in the classic puzzle"
 msgstr ""
-"Metti alla prova le tue capacità logiche in questo puzzle a griglia numerica"
-
-#: data/org.gnome.Sudoku.appdata.xml.in:10
-msgid ""
-"Play the popular Japanese logic game. GNOME Sudoku is a must-install for "
-"Sudoku lovers, with a simple, unobtrusive interface that makes playing "
-"Sudoku fun for players of any skill level."
-msgstr ""
-"Il popolare gioco giapponese di logica. GNOME Sudoku è il gioco perfetto per "
-"tutti gli amanti del Sudoku: dotato di una semplice interfaccia grafica, "
-"giocare a Sudoku sarà un'esperienza piacevole per i giocatori di tutti i "
-"livelli."
-
-#: data/org.gnome.Sudoku.appdata.xml.in:15
-msgid ""
-"Each game is assigned a difficulty similar to those given by newspapers and "
-"websites, so your game will be as easy or as difficult as you want it to be."
-msgstr ""
-"Ogni gioco ha un suo livello di difficoltà simile a quello usato da giornali "
-"e siti web in modo tale che la partita sia facile o difficile come più ti "
-"aggrada."
-
-#: data/org.gnome.Sudoku.appdata.xml.in:20
-msgid ""
-"If you like to play on paper, you can print games out. You can choose how "
-"many games you want to print per page and what difficulty of games you want "
-"to print: as a result, GNOME Sudoku can act a renewable Sudoku book for you."
-msgstr ""
-"E se vuoi giocare direttamente sulla carta, poi stampare comodamente i "
-"giochi. Puoi scegliere quanti stamparne per foglio e di quale livello di "
-"difficoltà: GNOME Sudoko è anche un libro di rompicapi sempre nuovo."
-
-#: data/org.gnome.Sudoku.appdata.xml.in:30
-msgid "A GNOME sudoku game preview"
-msgstr "Un'anteprima del gioco GNOME sudoku"
-
-#: data/org.gnome.Sudoku.appdata.xml.in:63
-msgid "The GNOME Project"
-msgstr "Il progetto GNOME"
+"Metti alla prova te stesso con il puzzle classicoMetti alla prova le tue "
+"capacità logiche in questo puzzle a griglia numerica"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Sudoku.desktop.in:6
+#: data/org.gnome.Sudoku.desktop.in.in:5
 msgid "magic;square;"
 msgstr "magic;magico;square;quadrato;"
 
-#: data/org.gnome.Sudoku.gschema.xml:11
-msgid "Difficulty level of sudokus to be printed"
-msgstr "Livello di difficoltà dei puzzle da stampare"
-
-#: data/org.gnome.Sudoku.gschema.xml:12
-msgid ""
-"Set the difficulty level of the sudokus you want to print. Possible values "
-"are: \"easy\", \"medium\", \"hard\", \"very_hard\""
-msgstr ""
-"Imposta il livello di difficoltà dei puzzle da stampare. Valori possibili "
-"sono: \"easy\", \"medium\", \"hard\" e \"very_hard\""
-
-#: data/org.gnome.Sudoku.gschema.xml:17
-msgid "Number of Sudokus to print"
-msgstr "Numero di puzzle da stampare"
-
 #: data/org.gnome.Sudoku.gschema.xml:18
-msgid "Set the number of sudokus you want to print"
-msgstr "Imposta il numero di puzzle da stampare"
+msgid "Initialize the earmarks with the possible values for each cell"
+msgstr "Inizializza le annotazioni con i valori possibili per ogni cella"
 
-#: data/org.gnome.Sudoku.gschema.xml:23
-msgid "Number of Sudokus to print per page"
-msgstr "Numero di puzzle da stampare per pagina"
-
-#: data/org.gnome.Sudoku.gschema.xml:24
-msgid "Set the number of sudokus you want to print per page"
-msgstr "Imposta il numero di puzzle da stampare per pagina"
-
-#: data/org.gnome.Sudoku.gschema.xml:28
-msgid "Warn about unfillable squares and duplicate numbers"
-msgstr "Avvisa dei riquadri non completabili e dei numeri duplicati"
+#: data/org.gnome.Sudoku.gschema.xml:25
+msgid "Check for duplicates in row, column and block"
+msgstr "Controlla i duplicati nella riga, nella colonna e nel blocco"
 
 #: data/org.gnome.Sudoku.gschema.xml:29
-msgid ""
-"Displays a big red X in a square if it cannot possibly be filled by any "
-"number and duplicate numbers are highlighted in red"
+msgid "Check earmarks against duplicates in row, column and block"
 msgstr ""
-"Visualizza una X rossa su un quadrato se non può essere completato con alcun "
-"numero e i numeri duplicati sono evidenziati in rosso"
+"Controlla le annotazioni rispetto ai duplicati nella riga, nella colonna e "
+"nel blocco"
 
 #: data/org.gnome.Sudoku.gschema.xml:33
-msgid "Highlight row, column and square that contain the selected cell"
-msgstr "Evidenzia riga, colonna e riquadro che contengono la cella selezionata"
+msgid "Toggle timer and pause buttons"
+msgstr "Attiva o disattiva i pulsanti del cronometro e della pausa"
 
 #: data/org.gnome.Sudoku.gschema.xml:37
+msgid "Additionally check against the solution for warnings"
+msgstr "Controlla inoltre la soluzione per generare avvisi"
+
+#: data/org.gnome.Sudoku.gschema.xml:41
+msgid "Automatically clear related earmarks on new number insertion"
+msgstr ""
+"Cancella automaticamente le annotazioni correlate quando viene inserito un "
+"nuovo numero"
+
+#: data/org.gnome.Sudoku.gschema.xml:45
+msgid "Display number picker on second click"
+msgstr "Mostra il selettore dei numeri al secondo clic"
+
+#: data/org.gnome.Sudoku.gschema.xml:49
+msgid "Highlight the selected cell's row and column"
+msgstr "Evidenzia la riga e la colonna della cella selezionata"
+
+#: data/org.gnome.Sudoku.gschema.xml:53
+msgid "Highlight the selected cell's block"
+msgstr "Evidenzia il blocco della cella selezionata"
+
+#: data/org.gnome.Sudoku.gschema.xml:57
+msgid "Highlight the selected cell's matching numbers"
+msgstr "Evidenzia i numeri corrispondenti a quello della cella selezionata"
+
+#: data/org.gnome.Sudoku.gschema.xml:64
+msgid "Zoom level"
+msgstr "Livello di ingrandimento"
+
+#: data/org.gnome.Sudoku.gschema.xml:68
 msgid "Width of the window in pixels"
 msgstr "Larghezza della finestra in pixel"
 
-#: data/org.gnome.Sudoku.gschema.xml:41
+#: data/org.gnome.Sudoku.gschema.xml:72
 msgid "Height of the window in pixels"
 msgstr "Altezza della finestra in pixel"
 
-#: data/org.gnome.Sudoku.gschema.xml:45
+#: data/org.gnome.Sudoku.gschema.xml:76
 msgid "true if the window is maximized"
 msgstr "VERO se la finestra è massimizzata"
 
-#: data/print-dialog.ui:18
+#: data/org.gnome.Sudoku.gschema.xml:80
+msgid "true if the window is fullscreen"
+msgstr "VERO se la finestra è a schermo intero"
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:7
+msgid "GNOME Sudoku"
+msgstr "GNOME Sudoku"
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:10
+msgid ""
+"GNOME Sudoku is a must-install for puzzle lovers. Based on the popular "
+"Japanese game, it comes with a simple interface that makes playing Sudoku "
+"fun for players of all skill level."
+msgstr ""
+"GNOME Sudoku è imperdibile per gli amanti dei puzzle. Basato sul popolare "
+"gioco giapponese, offre un'interfaccia semplice che rende divertente giocare "
+"a Sudoku per giocatori di ogni livello."
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:15
+msgid "Features:"
+msgstr "Caratteristiche:"
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:17
+msgid "Automatically save and restore your session."
+msgstr "Salva e ripristina automaticamente la sessione."
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:18
+msgid "Generate an infinite amount of new puzzles with qqwing."
+msgstr "Genera un numero infinito di nuovi puzzle con qqwing."
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:19
+msgid "Easily share puzzles with friends, or save them for later."
+msgstr "Condividi facilmente i puzzle con gli amici oppure salvali per dopo."
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:20
+msgid "Adjust a scalable grid to your preferences."
+msgstr "Adatta una griglia ridimensionabile alle tue preferenze."
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:21
+msgid "Use the mouse, keyboard or touch to complete the puzzles."
+msgstr "Usa il mouse, la tastiera o il tocco per completare i puzzle."
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:22
+msgid "Set up advanced strategies like X-Wings with earmarks."
+msgstr "Imposta strategie avanzate come X-Wing usando le annotazioni."
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:23
+msgid "Take advantage of the highlighter to narrow down possibilities."
+msgstr "Usa l'evidenziatore per restringere le possibilità."
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:24
+msgid "Get help with the built-in warnings."
+msgstr "Ricevi aiuto dagli avvisi integrati."
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:25
+msgid "Keep track of your progression with highscores and a timer."
+msgstr "Tieni traccia dei tuoi progressi con i punteggi migliori e un cronometro."
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:26
+msgid "Print puzzles to play Sudoku on the go."
+msgstr "Stampa i puzzle per giocare a Sudoku ovunque ti trovi."
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:32
+msgid "A GNOME sudoku game preview"
+msgstr "Un'anteprima del gioco di sudoku di GNOME"
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:36
+msgid "A GNOME sudoku game in dark mode featuring earmarks and warnings"
+msgstr "Un gioco di sudoku di GNOME in modalità scura con annotazioni e avvisi"
+
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:57
+msgid "The GNOME Project"
+msgstr "Il progetto GNOME"
+
+#: src/blueprints/game-view.blp:6
+msgid "Paused"
+msgstr "In pausa"
+
+#: src/blueprints/game-view.blp:22
+msgid "Undo Action"
+msgstr "Annulla l'azione"
+
+#: src/blueprints/game-view.blp:30
+msgid "Redo Action"
+msgstr "Ripete l'azione"
+
+#: src/blueprints/game-view.blp:38
+msgid "Earmark Mode"
+msgstr "Modalità annotazioni"
+
+#: src/blueprints/game-view.blp:50
+msgid "Pause"
+msgstr "Pausa"
+
+#: src/blueprints/game-view.blp:57
+msgid "Play"
+msgstr "Riprende"
+
+#: src/blueprints/game-view.blp:80
+msgid "Clock"
+msgstr "Orologio"
+
+#: src/blueprints/menu-button.blp:7 src/game_view.rs:502
+msgid "_New Game…"
+msgstr "_Nuova partita…"
+
+#: src/blueprints/menu-button.blp:12
+msgid "_Puzzle"
+msgstr "_Puzzle"
+
+#: src/blueprints/menu-button.blp:16
+msgid "_Reset"
+msgstr "_Azzera"
+
+#: src/blueprints/menu-button.blp:23
+msgid "_Share"
+msgstr "_Condividi"
+
+#: src/blueprints/menu-button.blp:28
+msgid "_Save As…"
+msgstr "_Salva con nome…"
+
+#: src/blueprints/menu-button.blp:33
+msgid "_Export…"
+msgstr "_Esporta…"
+
+#: src/blueprints/menu-button.blp:40
+msgid "Print _Generator"
+msgstr "_Generatore di stampe"
+
+#: src/blueprints/menu-button.blp:49
+msgid "Zoom"
+msgstr "Ingrandimento"
+
+#: src/blueprints/menu-button.blp:68
+msgid "_Preferences"
+msgstr "_Preferenze"
+
+#: src/blueprints/menu-button.blp:73
+msgid "_Keyboard Shortcuts"
+msgstr "Scorciatoie da _tastiera"
+
+#: src/blueprints/menu-button.blp:78
+msgid "_Help"
+msgstr "A_iuto"
+
+#: src/blueprints/menu-button.blp:83
+msgid "_About Sudoku"
+msgstr "I_nformazioni su Sudoku"
+
+#: src/blueprints/menu-button.blp:93
+msgid "Main Menu"
+msgstr "Menu principale"
+
+#: src/blueprints/menu-button.blp:102
+msgid "Zoom Out"
+msgstr "Riduce l'ingrandimento"
+
+#: src/blueprints/menu-button.blp:114
+msgid "Zoom In"
+msgstr "Aumenta l'ingrandimento"
+
+#: src/blueprints/menu-button.blp:129
+msgid "Fullscreen"
+msgstr "Schermo intero"
+
+#: src/blueprints/menu-button.blp:140
+msgid "Leave Fullscreen"
+msgstr "Esce dallo schermo intero"
+
+#: src/blueprints/preferences-dialog.blp:7
+msgctxt "preferences dialog"
+msgid "General"
+msgstr "Generali"
+
+#: src/blueprints/preferences-dialog.blp:10
+msgctxt "General Preferences"
+msgid "_Timer and Highscores"
+msgstr "_Cronometro e punteggi migliori"
+
+#: src/blueprints/preferences-dialog.blp:15
+msgctxt "General Preferences"
+msgid "Automatically _Clean Earmarks"
+msgstr "Pulire automaticamente le _annotazioni"
+
+#: src/blueprints/preferences-dialog.blp:20
+msgctxt "General Preferences"
+msgid "Number Picker on _Second Click"
+msgstr "Selettore dei numeri al _secondo clic"
+
+#: src/blueprints/preferences-dialog.blp:25
+msgctxt "General Preferences"
+msgid "Show Earmark _Possibilities"
+msgstr "Mostrare le annotazioni _possibili"
+
+#: src/blueprints/preferences-dialog.blp:31
+msgctxt "Preferences Dialog"
+msgid "Warnings"
+msgstr "Avvisi"
+
+#: src/blueprints/preferences-dialog.blp:33
+msgctxt "Warning Preferences"
+msgid "_Duplicate Warnings"
+msgstr "Avvisi sui _duplicati"
+
+#: src/blueprints/preferences-dialog.blp:38
+msgctxt "Warning Preferences"
+msgid "S_olution Warnings"
+msgstr "Avvisi sulla _soluzione"
+
+#: src/blueprints/preferences-dialog.blp:43
+msgctxt "Warning Preferences"
+msgid "_Earmark Warnings"
+msgstr "Avvisi sulle _annotazioni"
+
+#: src/blueprints/preferences-dialog.blp:49
+msgctxt "Preferences Dialog"
+msgid "Highlighter"
+msgstr "Evidenziatore"
+
+#: src/blueprints/preferences-dialog.blp:52
+msgctxt "Highlighter Preferences"
+msgid "Highlight _Row and Column"
+msgstr "Evidenziare _riga e colonna"
+
+#: src/blueprints/preferences-dialog.blp:57
+msgctxt "Highlighter Preferences"
+msgid "Highlight _Block"
+msgstr "Evidenziare il _blocco"
+
+#: src/blueprints/preferences-dialog.blp:62
+msgctxt "Highlighter Preferences"
+msgid "Highlight Matching _Numbers"
+msgstr "Evidenzia i _numeri corrispondenti"
+
+#: src/blueprints/print-generator-dialog.blp:5
 msgid "Print Multiple Puzzles"
 msgstr "Stampa puzzle"
 
-#: data/print-dialog.ui:27
-msgid "_Cancel"
-msgstr "A_nnulla"
-
-#: data/print-dialog.ui:65
-msgid "_Number of puzzles"
+#: src/blueprints/print-generator-dialog.blp:23
+msgid "_Number of Puzzles"
 msgstr "_Numero di puzzle"
 
-#: data/print-dialog.ui:101
-msgid "_Number of puzzles per page"
-msgstr "Numero di puzzle per _pagina"
+#: src/blueprints/print-generator-dialog.blp:37
+msgid "_Number of Puzzles per Page"
+msgstr "_Numero di puzzle per pagina"
 
-#: data/print-dialog.ui:138
-msgid "Difficulty"
-msgstr "Difficoltà"
+#: src/blueprints/print-generator-dialog.blp:50
+msgid "_Difficulty"
+msgstr "_Difficoltà"
 
-#: lib/sudoku-board.vala:591
-msgid "Unknown Difficulty"
-msgstr "Difficoltà sconosciuta"
+#: src/blueprints/print-generator-dialog.blp:55
+msgid "Easy"
+msgstr "Facile"
 
-#: lib/sudoku-board.vala:593
+#: src/blueprints/print-generator-dialog.blp:56
+msgid "Medium"
+msgstr "Media"
+
+#: src/blueprints/print-generator-dialog.blp:57
+msgid "Hard"
+msgstr "Difficile"
+
+#: src/blueprints/print-generator-dialog.blp:58
+msgid "Very Hard"
+msgstr "Molto difficile"
+
+#: src/blueprints/print-generator-dialog.blp:64
+msgid "Print _Current Puzzle"
+msgstr "Stampa puzzle _corrente"
+
+#: src/blueprints/print-generator-dialog.blp:72
+msgid "_Print…"
+msgstr "_Stampa…"
+
+#: src/blueprints/start-view.blp:13
+msgid "Select Difficulty"
+msgstr "Selezionare la difficoltà"
+
+#: src/blueprints/start-view.blp:21
+msgid "Back"
+msgstr "Indietro"
+
+#: src/blueprints/start-view.blp:32
+msgid "Select Puzzle Difficulty"
+msgstr "Selezionare la difficoltà del puzzle"
+
+#: src/blueprints/start-view.blp:50
+msgctxt "Difficulty"
+msgid "_Custom"
+msgstr "_Personalizzata"
+
+#: src/blueprints/start-view.blp:65
+msgctxt "Difficulty"
+msgid "_Easy"
+msgstr "_Facile"
+
+#: src/blueprints/start-view.blp:79
+msgctxt "Difficulty"
+msgid "_Medium"
+msgstr "_Media"
+
+#: src/blueprints/start-view.blp:93
+msgctxt "Difficulty"
+msgid "_Hard"
+msgstr "_Difficile"
+
+#: src/blueprints/start-view.blp:107
+msgctxt "Difficulty"
+msgid "_Very Hard"
+msgstr "_Molto difficile"
+
+#: src/blueprints/start-view.blp:120 src/start_view.rs:120
+msgid "_Start Game"
+msgstr "_Inizia partita"
+
+#: src/blueprints/start-view.blp:137
+msgid "_Open..."
+msgstr "_Apri…"
+
+#: src/blueprints/start-view.blp:148
+msgid "_Start Shared Game"
+msgstr "_Inizia partita condivisa"
+
+#: src/blueprints/start-view.blp:164
+msgid "_Open…"
+msgstr "_Apri…"
+
+#: src/blueprints/shortcuts-dialog.blp:7
+msgctxt "Shortcuts Window"
+msgid "Game"
+msgstr "Partita"
+
+#: src/blueprints/shortcuts-dialog.blp:11
+#: src/blueprints/shortcuts-dialog.blp:16
+msgctxt "Shortcuts Window"
+msgid "Move"
+msgstr "Spostamento"
+
+#: src/blueprints/shortcuts-dialog.blp:20
+msgctxt "Shortcuts Window"
+msgid "Earmarks"
+msgstr "Annotazioni"
+
+#: src/blueprints/shortcuts-dialog.blp:25
+msgctxt "Shortcuts Window"
+msgid "Clear Cell"
+msgstr "Pulisce la cella"
+
+#: src/blueprints/shortcuts-dialog.blp:30
+msgctxt "Shortcuts Window"
+msgid "Number Picker"
+msgstr "Selettore dei numeri"
+
+#: src/blueprints/shortcuts-dialog.blp:35
+msgctxt "Shortcuts Window"
+msgid "Earmark Picker"
+msgstr "Selettore delle annotazioni"
+
+#: src/blueprints/shortcuts-dialog.blp:42
+msgctxt "Shortcuts Window"
+msgid "Earmark Mode"
+msgstr "Modalità annotazioni"
+
+#: src/blueprints/shortcuts-dialog.blp:47
+msgctxt "Shortcuts Window"
+msgid "Pause"
+msgstr "Mette in pausa"
+
+#: src/blueprints/shortcuts-dialog.blp:52
+msgctxt "Shortcuts Window"
+msgid "Undo"
+msgstr "Annulla"
+
+#: src/blueprints/shortcuts-dialog.blp:57
+msgctxt "Shortcuts Window"
+msgid "Redo"
+msgstr "Ripete"
+
+#: src/blueprints/shortcuts-dialog.blp:64
+msgctxt "Shortcuts Window"
+msgid "New Game…"
+msgstr "Nuova partita…"
+
+#: src/blueprints/shortcuts-dialog.blp:69
+msgctxt "Shortcuts Window"
+msgid "Zoom In"
+msgstr "Aumenta l'ingrandimento"
+
+#: src/blueprints/shortcuts-dialog.blp:74
+msgctxt "Shortcuts Window"
+msgid "Zoom Out"
+msgstr "Riduce l'ingrandimento"
+
+#: src/blueprints/shortcuts-dialog.blp:79
+msgctxt "Shortcuts Window"
+msgid "Zoom Reset"
+msgstr "Reimposta l'ingrandimento"
+
+#: src/blueprints/shortcuts-dialog.blp:84
+msgctxt "Shortcuts Window"
+msgid "Puzzle"
+msgstr "Puzzle"
+
+#: src/blueprints/shortcuts-dialog.blp:88
+msgctxt "Shortcuts Window"
+msgid "Reset"
+msgstr "Azzera"
+
+#: src/blueprints/shortcuts-dialog.blp:93
+msgctxt "Shortcuts Window"
+msgid "Share"
+msgstr "Condivide"
+
+#: src/blueprints/shortcuts-dialog.blp:98
+msgctxt "Shortcuts Window"
+msgid "Save As…"
+msgstr "Salva con nome…"
+
+#: src/blueprints/shortcuts-dialog.blp:103
+msgctxt "Shortcuts Window"
+msgid "Export…"
+msgstr "Esporta…"
+
+#: src/blueprints/shortcuts-dialog.blp:108
+msgctxt "Shortcuts Window"
+msgid "Print Generator"
+msgstr "Generatore di stampe"
+
+#: src/blueprints/shortcuts-dialog.blp:113
+msgctxt "Shortcuts Window"
+msgid "Window"
+msgstr "Finestra"
+
+#: src/blueprints/shortcuts-dialog.blp:117
+msgctxt "Shortcuts Window"
+msgid "Go Back"
+msgstr "Torna indietro"
+
+#: src/blueprints/shortcuts-dialog.blp:122
+msgctxt "Shortcuts Window"
+msgid "Preferences"
+msgstr "Preferenze"
+
+#: src/blueprints/shortcuts-dialog.blp:127
+msgctxt "Shortcuts Window"
+msgid "Keyboard Shortcuts"
+msgstr "Scorciatoie da tastiera"
+
+#: src/blueprints/shortcuts-dialog.blp:132
+msgctxt "Shortcuts Window"
+msgid "Quit"
+msgstr "Esce"
+
+#: src/blueprints/shortcuts-dialog.blp:137
+msgctxt "Shortcuts Window"
+msgid "Help"
+msgstr "Aiuto"
+
+#: src/blueprints/shortcuts-dialog.blp:142
+msgctxt "Shortcuts Window"
+msgid "Menu"
+msgstr "Menù"
+
+#: src/blueprints/shortcuts-dialog.blp:147
+msgctxt "Shortcuts Window"
+msgid "Fullscreen"
+msgstr "Schermo intero"
+
+#: src/lib/enums.rs:50
 msgid "Easy Difficulty"
 msgstr "Facile"
 
-#: lib/sudoku-board.vala:595
+#: src/lib/enums.rs:51
 msgid "Medium Difficulty"
 msgstr "Media"
 
-#: lib/sudoku-board.vala:597
+#: src/lib/enums.rs:52
 msgid "Hard Difficulty"
 msgstr "Difficile"
 
-#: lib/sudoku-board.vala:599
+#: src/lib/enums.rs:53
 msgid "Very Hard Difficulty"
 msgstr "Molto difficile"
 
-#: lib/sudoku-board.vala:601
-msgid "Custom Puzzle"
-msgstr "Puzzle personalizzato"
+#: src/earmark_picker.rs:73
+msgid "Lock"
+msgstr "Blocca"
+
+#: src/earmark_picker.rs:81 src/value_picker.rs:75
+msgid "Clear"
+msgstr "Pulisci"
+
+#: src/game_view.rs:404
+msgid "Puzzle copied to clipboard"
+msgstr "Puzzle copiato negli appunti"
+
+#: src/game_view.rs:440
+msgctxt ".skp is a file extension"
+msgid "Sudoku puzzle.skp"
+msgstr "Puzzle sudoku.skp"
+
+#: src/game_view.rs:490
+msgid "Puzzle Completed!"
+msgstr "Puzzle completato!"
+
+#: src/game_view.rs:492
+msgid "_Quit"
+msgstr "_Esci"
+
+#: src/game_view.rs:495
+msgid "_Change Difficulty"
+msgstr "_Cambia difficoltà"
+
+#: src/game_view.rs:496 src/game_view.rs:501
+msgid "_Play Again"
+msgstr "_Gioca di nuovo"
 
 #. Help string for command line --version flag
-#: src/gnome-sudoku.vala:72
+#: src/main.rs:167
 msgid "Show release version"
 msgstr "Mostra il numero di versione"
 
-#. Help string for command line --show-possible flag
-#: src/gnome-sudoku.vala:76
-msgid "Show the possible values for each cell"
-msgstr "Mostra i possibili valori per ogni cella"
+#: src/printer.rs:52
+msgid "Error printing file:"
+msgstr "Errore nella stampa del file:"
 
-#. Error dialog shown when starting a custom game that is not valid.
-#: src/gnome-sudoku.vala:224
-msgid "The puzzle you have entered is not a valid Sudoku."
-msgstr "Il puzzle inserito non è un Sudoku valido."
-
-#: src/gnome-sudoku.vala:224
-msgid "Please enter a valid puzzle."
-msgstr "Inserire un puzzle valido."
-
-#. Warning dialog shown when starting a custom game that has multiple solutions.
-#: src/gnome-sudoku.vala:233
-msgid "The puzzle you have entered has multiple solutions."
-msgstr "Il puzzle inserito ha molteplici soluzioni."
-
-#: src/gnome-sudoku.vala:233
-msgid "Valid Sudoku puzzles have exactly one solution."
-msgstr "I puzzle Sudoku validi hanno un'unica soluzione."
-
-#: src/gnome-sudoku.vala:235
-msgid "_Back"
-msgstr "In_dietro"
-
-#: src/gnome-sudoku.vala:236
-msgid "Play _Anyway"
-msgstr "Gioc_a comunque"
-
-#: src/gnome-sudoku.vala:279
-#, c-format
-msgid "Well done, you completed the puzzle in %d minute!"
-msgid_plural "Well done, you completed the puzzle in %d minutes!"
-msgstr[0] "Hai completato il puzzle in %d minuto!"
-msgstr[1] "Hai completato il puzzle in %d minuti!"
-
-#: src/gnome-sudoku.vala:283
-msgid "_Quit"
+#: src/printer.rs:55
+msgid "_Close"
 msgstr "_Chiudi"
 
-#: src/gnome-sudoku.vala:284
-msgid "Play _Again"
-msgstr "Ri_gioca"
+#: src/start_view.rs:167
+msgid "Failed to import the puzzle, please enter a valid Sudoku puzzle"
+msgstr "Importazione del puzzle non riuscita; inserire un puzzle sudoku valido"
 
-#: src/gnome-sudoku.vala:390
-msgid "Reset the board to its original state?"
-msgstr "Reimpostare la partita al suo stato originale?"
+#: src/start_view.rs:170
+msgid "_Cancel"
+msgstr "A_nnulla"
 
-#. Appears on the About dialog. %s is the version of the QQwing puzzle generator in use.
-#: src/gnome-sudoku.vala:485
-#, c-format
-msgid ""
-"The popular Japanese logic puzzle\n"
-"\n"
-"Puzzles generated by QQwing %s"
-msgstr ""
-"Il popolare puzzle giapponese di logica.\n"
-"\n"
-"Puzzle generati da QQwing %s"
+#: src/start_view.rs:171
+msgid "_Try Again"
+msgstr "_Riprova"
 
-#: src/gnome-sudoku.vala:496
+#: src/window.rs:320
 msgid "translator-credits"
 msgstr ""
 "Milo Casagrande <milo@milo.name>\n"
 "Gruppo traduzione Italiano di Ubuntu <gruppo-traduzione@ubuntu-it.org>\n"
 "Francesco Marletta <francesco.marletta@tiscali.it>\n"
-"Fabrizio Stefani <f.stef@it.gnome.org>"
+"Fabrizio Stefani <f.stef@it.gnome.org>\n"
+"Salvatore Cocuzza <info@salvatorecocuzza.it>"
 
-#: src/number-picker.vala:85
-msgid "Clear"
-msgstr "Pulisci"
+#~ msgid "The puzzle's difficulty"
+#~ msgstr "Difficoltà del puzzle"
 
-#. Error message if printing fails
-#: src/sudoku-printer.vala:47
-msgid "Error printing file:"
-msgstr "Errore nello stampare il file:"
+#~ msgid "Unknown Difficulty"
+#~ msgstr "Difficoltà sconosciuta"
 
-#. Text on overlay when game is paused
-#: src/sudoku-view.vala:634
-msgid "Paused"
-msgstr "In pausa"
+#~ msgid "Unlock"
+#~ msgstr "Sblocca"
 
-#: src/sudoku-window.vala:153
-msgid "Select Difficulty"
-msgstr "Seleziona difficoltà"
+#~ msgid "_Clear Board"
+#~ msgstr "Pu_lisci tavola"
 
-#: src/sudoku-window.vala:214
-msgid "Create Puzzle"
-msgstr "Crea puzzle"
+#~ msgid "Print _Multiple Puzzles…"
+#~ msgstr "Stampa puzzle _multipli…"
+
+#~ msgid "Start playing the custom puzzle you have created"
+#~ msgstr "Inizia a giocare con il puzzle personalizzato appena creato"
+
+#~ msgid "Go back to the current game"
+#~ msgstr "Torna al gioco corrente"
+
+#~ msgid "_Create your own puzzle"
+#~ msgstr "_Crea un puzzle personalizzato"
+
+#~ msgid ""
+#~ "Each game is assigned a difficulty similar to those given by newspapers "
+#~ "and websites, so your game will be as easy or as difficult as you want it "
+#~ "to be."
+#~ msgstr ""
+#~ "Ogni gioco ha un suo livello di difficoltà simile a quello usato da "
+#~ "giornali e siti web in modo tale che la partita sia facile o difficile "
+#~ "come più ti aggrada."
+
+#~ msgid ""
+#~ "If you like to play on paper, you can print games out. You can choose how "
+#~ "many games you want to print per page and what difficulty of games you "
+#~ "want to print: as a result, GNOME Sudoku can act a renewable Sudoku book "
+#~ "for you."
+#~ msgstr ""
+#~ "E se vuoi giocare direttamente sulla carta, poi stampare comodamente i "
+#~ "giochi. Puoi scegliere quanti stamparne per foglio e di quale livello di "
+#~ "difficoltà: GNOME Sudoko è anche un libro di rompicapi sempre nuovo."
+
+#~ msgid "Difficulty level of sudokus to be printed"
+#~ msgstr "Livello di difficoltà dei puzzle da stampare"
+
+#~ msgid ""
+#~ "Set the difficulty level of the sudokus you want to print. Possible "
+#~ "values are: \"easy\", \"medium\", \"hard\", \"very_hard\""
+#~ msgstr ""
+#~ "Imposta il livello di difficoltà dei puzzle da stampare. Valori possibili "
+#~ "sono: \"easy\", \"medium\", \"hard\" e \"very_hard\""
+
+#~ msgid "Number of Sudokus to print"
+#~ msgstr "Numero di puzzle da stampare"
+
+#~ msgid "Set the number of sudokus you want to print"
+#~ msgstr "Imposta il numero di puzzle da stampare"
+
+#~ msgid "Number of Sudokus to print per page"
+#~ msgstr "Numero di puzzle da stampare per pagina"
+
+#~ msgid "Set the number of sudokus you want to print per page"
+#~ msgstr "Imposta il numero di puzzle da stampare per pagina"
+
+#~ msgid "Warn about unfillable squares and duplicate numbers"
+#~ msgstr "Avvisa dei riquadri non completabili e dei numeri duplicati"
+
+#~ msgid ""
+#~ "Displays a big red X in a square if it cannot possibly be filled by any "
+#~ "number and duplicate numbers are highlighted in red"
+#~ msgstr ""
+#~ "Visualizza una X rossa su un quadrato se non può essere completato con "
+#~ "alcun numero e i numeri duplicati sono evidenziati in rosso"
+
+#~ msgid "Highlight row, column and square that contain the selected cell"
+#~ msgstr ""
+#~ "Evidenzia riga, colonna e riquadro che contengono la cella selezionata"
+
+#~ msgid "The puzzle you have entered is not a valid Sudoku."
+#~ msgstr "Il puzzle inserito non è un Sudoku valido."
+
+#~ msgid "Please enter a valid puzzle."
+#~ msgstr "Inserire un puzzle valido."
+
+#~ msgid "The puzzle you have entered has multiple solutions."
+#~ msgstr "Il puzzle inserito ha molteplici soluzioni."
+
+#~ msgid "Valid Sudoku puzzles have exactly one solution."
+#~ msgstr "I puzzle Sudoku validi hanno un'unica soluzione."
+
+#~ msgid "Play _Anyway"
+#~ msgstr "Gioc_a comunque"
+
+#, c-format
+#~ msgid "Well done, you completed the puzzle in %d minute!"
+#~ msgid_plural "Well done, you completed the puzzle in %d minutes!"
+#~ msgstr[0] "Hai completato il puzzle in %d minuto!"
+#~ msgstr[1] "Hai completato il puzzle in %d minuti!"
+
+#~ msgid "Reset the board to its original state?"
+#~ msgstr "Reimpostare la partita al suo stato originale?"
+
+#, c-format
+#~ msgid ""
+#~ "The popular Japanese logic puzzle\n"
+#~ "\n"
+#~ "Puzzles generated by QQwing %s"
+#~ msgstr ""
+#~ "Il popolare puzzle giapponese di logica.\n"
+#~ "\n"
+#~ "Puzzle generati da QQwing %s"
+
+#~ msgid "Create Puzzle"
+#~ msgstr "Crea puzzle"
