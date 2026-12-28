@@ -8,8 +8,8 @@
 msgid ""
 msgstr "Project-Id-Version: gnome-sudoku master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-sudoku/issues/\n"
-"POT-Creation-Date: 2026-04-10 15:26+0000\n"
-"PO-Revision-Date: 2026-06-06 10:00+0100\n"
+"POT-Creation-Date: 2026-09-12 05:27+0000\n"
+"PO-Revision-Date: 2026-12-28 10:00+0100\n"
 "Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
@@ -18,7 +18,7 @@ msgstr "Project-Id-Version: gnome-sudoku master\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: data/org.gnome.Sudoku.desktop.in.in:2 src/blueprints/game-view.blp:12
+#: data/org.gnome.Sudoku.desktop.in.in:2 src/blueprints/game-view.blp:13
 #: src/blueprints/start-view.blp:12 src/blueprints/window.blp:5
 msgid "Sudoku"
 msgstr "Sudoku"
@@ -160,6 +160,10 @@ msgstr "GNOMEren sudoku joko baten aurrebista"
 msgid "A GNOME sudoku game in dark mode featuring earmarks and warnings"
 msgstr "GNOMEren sudoku-joko bat modu ilunean, ohartxoak eta abisuak bistan dituela"
 
+#: data/org.gnome.Sudoku.metainfo.xml.in.in:57
+msgid "The GNOME Project"
+msgstr "GNOME proiektua"
+
 #: lib/board.vala:839 lib/board.vala:850
 msgid "Unknown Difficulty"
 msgstr "Zailtasun ezezaguna"
@@ -180,27 +184,31 @@ msgstr "Zailtasun zaila"
 msgid "Very Hard Difficulty"
 msgstr "Zailtasun oso zaila"
 
-#: src/blueprints/game-view.blp:22
+#: src/blueprints/game-view.blp:18
 msgid "Undo Action"
 msgstr "Desegin ekintza"
 
-#: src/blueprints/game-view.blp:33
+#: src/blueprints/game-view.blp:26
 msgid "Redo Action"
 msgstr "Berregin ekintza"
 
-#: src/blueprints/game-view.blp:46
+#: src/blueprints/game-view.blp:34
 msgid "Earmark Mode"
 msgstr "Ohartxoen modua"
 
-#: src/blueprints/game-view.blp:60
+#: src/blueprints/game-view.blp:46
 msgid "Pause"
 msgstr "Pausatu"
 
-#: src/blueprints/game-view.blp:69
+#: src/blueprints/game-view.blp:53
 msgid "Play"
 msgstr "Jokatu"
 
-#: src/blueprints/menu-button.blp:7 src/gnome-sudoku.vala:254
+#: src/blueprints/game-view.blp:76
+msgid "Clock"
+msgstr "Ordularia"
+
+#: src/blueprints/menu-button.blp:7 src/gnome-sudoku.vala:235
 msgid "_New Game…"
 msgstr "_Joko berria…"
 
@@ -410,7 +418,7 @@ msgctxt "Difficulty"
 msgid "_Very Hard"
 msgstr "_Oso zaila"
 
-#: src/blueprints/start-view.blp:120 src/gnome-sudoku.vala:331
+#: src/blueprints/start-view.blp:120 src/gnome-sudoku.vala:313
 msgid "_Start Game"
 msgstr "_Hasi jokoa"
 
@@ -563,16 +571,16 @@ msgctxt "Shortcuts Window"
 msgid "Fullscreen"
 msgstr "Pantaila osoa"
 
-#: src/game-view.vala:149
+#: src/game-view.vala:158
 msgid "Paused"
 msgstr "Pausatuta"
 
-#: src/game-view.vala:411
+#: src/game-view.vala:459
 msgctxt ".skp is a file extension"
 msgid "Sudoku puzzle.skp"
 msgstr "Sudoku puzzle.skp"
 
-#: src/game-view.vala:430
+#: src/game-view.vala:478
 msgid "Puzzle copied to clipboard"
 msgstr "Puzzlea arbelean kopiatu da"
 
@@ -582,54 +590,35 @@ msgid "Show release version"
 msgstr "Erakutsi argitaratze-bertsioa"
 
 #. Text in dialog that displays when the game is over.
-#: src/gnome-sudoku.vala:219
+#: src/gnome-sudoku.vala:223
 msgid "Puzzle Completed!"
 msgstr "Puzzlea osatu da"
 
-#: src/gnome-sudoku.vala:227
-#, c-format
-msgid "%d minute"
-msgid_plural "%d minutes"
-msgstr[0] "minutu %d"
-msgstr[1] "%d minutu"
-
-#. TRANSLATORS: %s is a localized time string in minute(s)
-#: src/gnome-sudoku.vala:232
-#, c-format
-msgid "Well done, you completed the puzzle in %s and set a new personal best!"
-msgstr "Ongi egina! Puzzlea %s minututan osatu duzu eta marka pertsonala ezarri duzu!"
-
-#. TRANSLATORS: %s is a localized time string in minute(s)
-#: src/gnome-sudoku.vala:238
-#, c-format
-msgid "Well done, you completed the puzzle in %s!"
-msgstr "Ongi egina! Puzzlea %s minututan osatu duzu!"
-
-#: src/gnome-sudoku.vala:245
+#: src/gnome-sudoku.vala:225
 msgid "_Quit"
 msgstr "Ir_ten"
 
-#: src/gnome-sudoku.vala:248
+#: src/gnome-sudoku.vala:228
 msgid "_Change Difficulty"
 msgstr "_Aldatu zailtasuna"
 
-#: src/gnome-sudoku.vala:249
+#: src/gnome-sudoku.vala:229
 msgid "_Play Again"
 msgstr "Jokatu _berriro"
 
-#: src/gnome-sudoku.vala:363
+#: src/gnome-sudoku.vala:345
 msgid "Failed to import the puzzle, please enter a valid Sudoku puzzle"
 msgstr "Huts egin du puzzlea inportatzeak sartu baliozko Sudoku puzzle bat"
 
-#: src/gnome-sudoku.vala:364
+#: src/gnome-sudoku.vala:346
 msgid "_Cancel"
 msgstr "_Utzi"
 
-#: src/gnome-sudoku.vala:365
+#: src/gnome-sudoku.vala:347
 msgid "_Try Again"
 msgstr "_Saiatu berriro"
 
-#: src/gnome-sudoku.vala:423
+#: src/gnome-sudoku.vala:406
 msgid "translator-credits"
 msgstr "translator-credits"
 
@@ -651,8 +640,25 @@ msgid "Error printing file:"
 msgstr "Errorea fitxategia inprimatzean:"
 
 #: src/printer.vala:45
-msgid "Close"
-msgstr "Itxi"
+msgid "_Close"
+msgstr "It_xi"
+
+#, c-format
+#~ msgid "%d minute"
+#~ msgid_plural "%d minutes"
+#~ msgstr[0] "minutu %d"
+#~ msgstr[1] "%d minutu"
+
+#, c-format
+#~ msgid ""
+#~ "Well done, you completed the puzzle in %s and set a new personal best!"
+#~ msgstr ""
+#~ "Ongi egina! Puzzlea %s minututan osatu duzu eta marka pertsonala ezarri "
+#~ "duzu!"
+
+#, c-format
+#~ msgid "Well done, you completed the puzzle in %s!"
+#~ msgstr "Ongi egina! Puzzlea %s minututan osatu duzu!"
 
 #~ msgid "Difficulty level of sudokus to be printed"
 #~ msgstr "Inprimatuko diren sudokuen zailtasun maila"
@@ -814,9 +820,6 @@ msgstr "Itxi"
 
 #~ msgid "Go back to the current game"
 #~ msgstr "Joan atzera uneko jokoan"
-
-#~ msgid "The GNOME Project"
-#~ msgstr "GNOME proiektua"
 
 #~ msgid "Additionally warn when correct solution is violated or not earmarked"
 #~ msgstr ""
